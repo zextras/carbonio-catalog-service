@@ -19,7 +19,6 @@ SPDX-License-Identifier: AGPL-3.0-only
   <properties>
     <revision>1.0.3</revision>
     <changelist>-SNAPSHOT</changelist>
-    <changelist>-SNAPSHOT</changelist>
     <compiler-plugin.version>3.13.0</compiler-plugin.version>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
