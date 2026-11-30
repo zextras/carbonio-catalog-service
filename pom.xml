@@ -13,11 +13,13 @@ SPDX-License-Identifier: AGPL-3.0-only
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.zextras.carbonio.catalog</groupId>
   <artifactId>carbonio-catalog-service</artifactId>
-  <version>${revision}</version>
+  <version>${revision}${changelist}</version>
   <name>carbonio catalog service</name>
 
   <properties>
     <revision>1.0.3</revision>
+    <changelist>-SNAPSHOT</changelist>
+    <changelist>-SNAPSHOT</changelist>
     <compiler-plugin.version>3.13.0</compiler-plugin.version>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -259,100 +261,42 @@ SPDX-License-Identifier: AGPL-3.0-only
 
   <repositories>
     <repository>
-      <id>default</id>
-      <name>Maven public</name>
-      <url>https://repo.maven.apache.org/maven2/</url>
-    </repository>
-    <repository>
+      <id>zextras-nexus</id>
+      <url>https://repo.zextras.tools/repository/java-sdk/</url>
       <releases>
         <enabled>true</enabled>
       </releases>
       <snapshots>
         <enabled>true</enabled>
       </snapshots>
-      <id>zextras-java-sdk</id>
-      <name>Zextras Artifact Manager-releases</name>
-      <url>https://zextras.jfrog.io/artifactory/java-sdk</url>
-    </repository>
-    <repository>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-      <id>zextras-public-snapshots</id>
-      <name>Zextras public maven snapshot repository</name>
-      <url>https://zextras.jfrog.io/artifactory/maven-snapshot</url>
-    </repository>
-    <repository>
-      <releases>
-        <enabled>true</enabled>
-      </releases>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-      <id>zextras-public-release</id>
-      <name>Zextras public maven release repository</name>
-      <url>https://zextras.jfrog.io/artifactory/public-maven-repo</url>
     </repository>
   </repositories>
   <pluginRepositories>
-    <pluginRepository>
-      <id>default</id>
-      <name>Maven public</name>
-      <url>https://repo.maven.apache.org/maven2/</url>
-    </pluginRepository>
     <pluginRepository>
       <id>jitpack.io</id>
       <name>Jitpack</name>
       <url>https://jitpack.io</url>
     </pluginRepository>
     <pluginRepository>
+      <id>zextras-nexus</id>
+      <url>https://repo.zextras.tools/repository/java-sdk/</url>
       <releases>
         <enabled>true</enabled>
       </releases>
       <snapshots>
         <enabled>true</enabled>
       </snapshots>
-      <id>zextras-java-sdk</id>
-      <name>Zextras Artifact Manager-releases</name>
-      <url>https://zextras.jfrog.io/artifactory/java-sdk</url>
-    </pluginRepository>
-    <pluginRepository>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
-      <id>zextras-public-snapshots</id>
-      <name>Zextras public maven snapshot repository</name>
-      <url>https://zextras.jfrog.io/artifactory/maven-snapshot</url>
-    </pluginRepository>
-    <pluginRepository>
-      <releases>
-        <enabled>true</enabled>
-      </releases>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-      <id>zextras-public-release</id>
-      <name>Zextras public maven release repository</name>
-      <url>https://zextras.jfrog.io/artifactory/public-maven-repo</url>
     </pluginRepository>
   </pluginRepositories>
 
   <distributionManagement>
     <repository>
-      <id>zextras-java-sdk</id>
-      <name>Zextras private repository</name>
-      <url>https://zextras.jfrog.io/artifactory/public-maven-repo</url>
+      <id>nexus-prod</id>
+      <url>https://repo.zextras.tools/repository/public-maven-repo/</url>
     </repository>
     <snapshotRepository>
-      <id>zextras-java-sdk</id>
-      <name>Zextras private repository</name>
-      <url>https://zextras.jfrog.io/artifactory/maven-snapshot</url>
+      <id>nexus-prod</id>
+      <url>https://repo.zextras.tools/repository/maven-snapshots/</url>
     </snapshotRepository>
   </distributionManagement>
 
